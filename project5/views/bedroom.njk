@@ -1,0 +1,27 @@
+{%extends "layouts/base.njk" %}
+
+{% block title %}Bedroom{% endblock %}
+{% block bedroomActive %}active{% endblock %}
+{% block roomName %}Bedroom{% endblock %}
+
+{% block scene %}
+<img src="/uploads/bedroom.PNG">
+
+<button class="item notebook" data-name="A notebook."
+    data-text="This is a notebook to write down random thoughts or take notes. There are some little drawings left on it.">
+    <img src="/uploads/notebook.PNG">
+</button>
+
+<button class="item clock" data-name="A clock." data-text="Good for waking me up tomorrow morning.">
+    <img src="/uploads/clock.PNG">
+</button>
+
+<button class="item calendar" data-name="A calendar."
+    data-text="You could use it to mark important dates, even though you might have everything on your phone. You notice a little cake around July 11.">
+    <img src="/uploads/calendar.PNG">
+</button>
+{% endblock %}
+
+{% block bottomNav %}
+<a href="/living-room">← living room</a>
+{% endblock %}

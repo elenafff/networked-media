@@ -1,0 +1,38 @@
+<html>
+
+<head>
+    <title>Sublet</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <main class="envelope-page">
+        <button class="envelope">
+            <img src="/uploads/envelope.PNG">
+        </button>
+
+        <section class="letter">
+            <h1>Dear Tenant,</h1>
+
+            <p>Welcome to your home!</p>
+            <p>I've left a few things around the apartment to help you settle in. Feel free to explore each room and
+                make
+                yourself comfortable.</p>
+            <p>One little thing before you get started — the Wi-Fi password is hidden somewhere in the apartment. This
+                is a little puzzle I left for every tenant and take a closer
+                look at every corner of the apartment. You might find a few clues along the way.</p>
+            <p>I hope you enjoy your stay and make some wonderful memories here.</p>
+
+            <p class="signature">Best,<br>Your Host</p>
+
+            <form class="sign-form" action="/move-in" method="POST">
+                <p>Ready to move in?</p>
+                <p>Sign your name below to begin your stay.</p>
+                <input type="text" id="tenant-name" name="tenantName" placeholder="Type your name..." required>
+                <button type="submit">move in</button>
+            </form>
+        </section>
+        <script src="/main.js"></script>
+</body>
+
+</html>

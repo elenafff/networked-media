@@ -1,0 +1,27 @@
+{%extends "layouts/base.njk" %}
+
+{% block title %}Kitchen{% endblock %}
+{% block kitchenActive %}active{% endblock %}
+{% block roomName %}Kitchen{% endblock %}
+
+{% block scene %}
+<img src="/uploads/kitchen.PNG">
+
+<button class="item sticky-notes" data-name="A sticky note left by the last tenant:" data-text="{{ lastNote.message }}">
+    <img src="/uploads/sticky_notes.PNG">
+</button>
+
+<button class="item pot" data-name="A pot."
+    data-text="A very helpful pot to cook something. Try making your first dinner using this.">
+    <img src="/uploads/pot.PNG">
+</button>
+
+<button class="item peaches" data-name="Peaches." data-text="Some welcoming fruit?">
+    <img src="/uploads/peaches.PNG">
+</button>
+{% endblock %}
+
+{% block bottomNav %}
+<a href="/entry">← entry</a>
+<a href="/living-room">living room →</a>
+{% endblock %}

@@ -1,0 +1,29 @@
+<html>
+
+<head>
+    <title>Archive</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <a href="/archive" class="tab active">Archive</a>
+    </nav>
+
+    <main class="archive">
+        <section class="archive-wall">
+            {% for note in allNotes %}
+            <article class="archive-note">
+                <p class="archive-message">{{ note.message }}</p>
+                <p class="archive-name">— {{ note.name }}</p>
+            </article>
+            {% endfor %}
+        </section>
+
+        <div class="archive-footer">
+            <a href="/entry">← back to the apartment</a>
+        </div>
+    </main>
+</body>
+
+</html>

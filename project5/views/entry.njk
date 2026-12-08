@@ -1,0 +1,23 @@
+{%extends "layouts/base.njk" %}
+
+{% block title %}Entry{% endblock %}
+{% block entryActive %}active{% endblock %}
+{% block roomName %}Entry{% endblock %}
+
+{% block scene %}
+<img src="/uploads/entry.PNG">
+
+<button class="item key" data-name="The room key."
+    data-text="This is your key to the apartment! Please remember to take it with you whenever you leave. The door locks automatically.">
+    <img src="/uploads/key.PNG">
+</button>
+
+<button class="item key-chain" data-name="A cat key chain."
+    data-text="This is a little gift for you. It's my cat Momo. I missed my days with her around in this apartment.">
+    <img src="/uploads/key_chain.PNG">
+</button>
+{% endblock %}
+
+{% block bottomNav %}
+<a href="/kitchen">kitchen →</a>
+{% endblock %}

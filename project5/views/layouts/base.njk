@@ -1,0 +1,40 @@
+{# basic layout of all pages #}
+<html>
+
+<head>
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    {# navigation bar #}
+    <nav class="nav-bar">
+        <a href="/entry" class="tab {% block entryActive %}{% endblock %}">Entry</a>
+        <a href="/kitchen" class="tab {% block kitchenActive %}{% endblock %}">Kitchen</a>
+        <a href="/living-room" class="tab {% block livingroomActive %}{% endblock %}">Living room</a>
+        <a href="/bedroom" class="tab {% block bedroomActive %}{% endblock %}">Bedroom</a>
+    </nav>
+    <main class="main-room">
+        <div class="scene">
+            {%block scene %}{% endblock %}
+        </div>
+
+        <section class="caption">
+            {# captions at the bottom of the scene #}
+            <h2 class="caption-title">{% block roomName %}{% endblock %}</h2>
+            <p class="caption-text">
+                <strong class="item-name"></strong>
+                <span class="item-text"></span>
+            </p>
+            {% block captionExtra %}{% endblock %}
+            {# bottom nav bar to switch between pages #}
+            <nav class="bottom-nav">
+                {% block bottomNav %}{% endblock %}
+            </nav>
+        </section>
+
+    </main>
+    <script src="/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+{%extends "layouts/base.njk" %}
+
+{% block title %}Living Room{% endblock %}
+{% block livingroomActive %}active{% endblock %}
+{% block roomName %}Living Room{% endblock %}
+
+{% block scene %}
+<img src="/uploads/living_room.PNG">
+
+<button class="item lily" data-name="Lily flowers."
+    data-text="Lilies are the favorite flowers of the host. She likes keeping fresh flowers around the apartment, especially when the city starts to feel a little too overwhelming.">
+    <img src="/uploads/lily_flower.PNG">
+</button>
+
+<button class="item mug" data-name="A mug." data-text="Have some coffee before starting moving in?">
+    <img src="/uploads/mug.PNG">
+</button>
+
+<button class="item cushion" data-name="Cushion"
+    data-text="Wow! Seems to be good for resting. The couch would probably be my favorite place in the apartment.">
+    <img src="/uploads/cushion.PNG">
+</button>
+
+<button class="item wifi" data-name="A WiFi router." data-text="Try looking for the password to get connected.">
+    <img src="/uploads/wifi.PNG">
+</button>
+{% endblock %}
+
+{% block captionExtra %}
+<form class="wifi-form {% if not error %}hidden{% endif %}" action="/connect" method="POST">
+    <input type="text" name="password"
+        placeholder="hint: What's the most important thing for the host? What is the host's favorite fruit? When's the host's birthday?">
+    <button type="submit">connect</button>
+    {% if error %}
+    <p class="wifi-error">{{ error }}</p>
+    {% endif %}
+</form>
+{% endblock %}
+
+{% block bottomNav %}
+<a href="/kitchen">← kitchen</a>
+<a href="/bedroom">bedroom →</a>
+{% endblock %}

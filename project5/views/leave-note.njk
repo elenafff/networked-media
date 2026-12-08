@@ -1,0 +1,27 @@
+<html>
+
+<head>
+    <title>Leave a note</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <main class="leave-note">
+        <section class="note-intro">
+            <h1>You're connected.</h1>
+            <p>Before you go, leave something for the next tenant.</p>
+        </section>
+
+        <form class="note-form" action="/submit-note" method="POST">
+            <div class="note-paper">
+                <textarea name="message" maxlength="200" placeholder="write something for the next tenant..."
+                    required></textarea>
+                <p class="note-name">— {{ tenantName }}</p>
+            </div>
+            <button type="submit">finish</button>
+        </form>
+
+    </main>
+</body>
+
+</html>
